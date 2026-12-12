@@ -2,6 +2,11 @@
 <!--
   LOOPY    /    A coloring puzzle in one file
   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Original puzzle and solving method shared by u/elemenohpee
+  https://www.reddit.com/user/elemenohpee/
+  https://www.reddit.com/r/mathematics/comments/1yj3aim/did_you_ever_make_these_doodles_as_a_kid_turns/
+  https://deegles.github.io/loopy/coloring-puzzle.pdf
+
   Play it by opening this file. Read it by searching for a chapter below.
   No network calls, libraries to install, or build step are needed to play.
 
@@ -959,6 +964,45 @@
           height: 165px;
         }
       }
+      /* The attribution remains visible even if JavaScript is unavailable. */
+      footer,
+      .references {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+      footer {
+        position: relative;
+        margin: -54px auto 0;
+        padding: 6px 12px 20px;
+        font-size: 14px;
+        color: #555067;
+      }
+      footer a {
+        color: #514282;
+        font-weight: 800;
+        text-decoration: underline;
+        text-decoration-color: #aa96e0;
+        text-underline-offset: 3px;
+        text-decoration-thickness: 1.5px;
+      }
+      footer a:hover {
+        color: var(--ink);
+        text-decoration-color: currentColor;
+      }
+      @media (max-width: 780px) {
+        footer {
+          margin: 0 auto;
+          flex-direction: column;
+          gap: 7px;
+          font-size: 13px;
+        }
+        .references {
+          gap: 14px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1085,6 +1129,33 @@
         </div>
       </section>
     </main>
+    <footer aria-label="Credits">
+      <span>
+        Original puzzle by
+        <a href="https://www.reddit.com/user/elemenohpee/" target="_blank" rel="noopener noreferrer">
+          u/elemenohpee
+        </a>
+      </span>
+      <span class="references">
+        <a
+          href="https://www.reddit.com/r/mathematics/comments/1yj3aim/did_you_ever_make_these_doodles_as_a_kid_turns/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Reddit thread
+        </a>
+        <a
+          href="https://deegles.github.io/loopy/coloring-puzzle.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Original PDF
+        </a>
+        <a href="https://github.com/deegles/loopy" target="_blank" rel="noopener noreferrer">
+          Source code
+        </a>
+      </span>
+    </footer>
     <dialog id="modal" aria-labelledby="modalTitle">
       <div class="modalHead">
         <h2 id="modalTitle"></h2>
